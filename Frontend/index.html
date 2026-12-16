@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="bs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Parking</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="parking-icon">P</div>
+      <div class="header-title">
+        <h1>Smart Parking</h1>
+        <p>Inteligentni sistem za praćenje parking mjesta</p>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="statistics">
+        <div class="stat-card">
+          <h3>Ukupno mjesta</h3>
+          <p id="ukupno">4</p>
+        </div>
+
+        <div class="stat-card">
+          <h3>Slobodna mjesta</h3>
+          <p id="slobodna">4</p>
+        </div>
+
+        <div class="stat-card">
+          <h3>Zauzeta mjesta</h3>
+          <p id="zauzeta">0</p>
+        </div>
+      </section>
+
+      <section class="overall-status">
+        <h2 id="statusNaslov">PARKING SLOBODAN</h2>
+        <p id="statusOpis">Sva parking mjesta su slobodna.</p>
+      </section>
+
+      <section class="parking-section">
+        <h2>Status parking mjesta</h2>
+
+        <div class="parking-grid" id="parkingGrid">
+          <div class="parking-card free" data-id="1">
+            <h3>Parking 1</h3>
+            <p>Slobodno</p>
+            <button onclick="promijeniStatus(1)">Promijeni status</button>
+          </div>
+
+          <div class="parking-card free" data-id="2">
+            <h3>Parking 2</h3>
+            <p>Slobodno</p>
+            <button onclick="promijeniStatus(2)">Promijeni status</button>
+          </div>
+
+          <div class="parking-card free" data-id="3">
+            <h3>Parking 3</h3>
+            <p>Slobodno</p>
+            <button onclick="promijeniStatus(3)">Promijeni status</button>
+          </div>
+
+          <div class="parking-card free" data-id="4">
+            <h3>Parking 4</h3>
+            <p>Slobodno</p>
+            <button onclick="promijeniStatus(4)">Promijeni status</button>
+          </div>
+        </div>
+      </section>
+      <div class="rampa-kontejner">
+        <button id="btnOtvoriRampu" class="btn-rampa" onclick="otvoriRampu()">
+          Otvori ulaznu rampu
+        </button>
+      </div> 
+    </main>
+    
+
+    <script src="skript.js"></script>
+  </body>
+</html>
