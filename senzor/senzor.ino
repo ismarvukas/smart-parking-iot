@@ -5,8 +5,8 @@
 #include <Adafruit_SSD1306.h>
 #include <ESP32Servo.h>
 
-const char* ssid = "UG1335";
-const char* password = "BE8766A4";
+const char* ssid = "------";
+const char* password = "------";
 
 const char* serverUrl = "http://192.168.0.6/api/parking";
 
